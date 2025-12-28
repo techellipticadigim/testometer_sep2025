@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Testometer - Test Page</title>
+    <style>
+        label{
+        font-size:20px;
+        color:red;
+       }
+       input{
+            width:300px;
+            height:40px;
+            font-size:18px;
+        }
+        .stylediv{
+            margin-left:40%;
+            margin-top:20px;
+         }
+        select{
+            width:300px;
+            height:40px;
+            font-size:18px;
+        }
+        button{
+            width:300px;
+            height:40px;
+            font-size:18px;
+            margin:10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="stylediv">
+        <div>
+            <label>First Name</label>
+            <input type = "text" id = "firstName" />
+        </div>
+        <div>
+            <label>Last Name</label>
+            <input type = "text" id = "lastName" />
+
+
+
+        </div>
+
+        <div>
+            <a href="https://www.google.com" target="_blank">Click me for Google</a>
+        </div>
+
+        <div>
+            <button onclick="profilesubmit();" id="submit"> Click me to Submit</button>
+        </div>
+        <div id="msgdiv">
+
+        </div>
+
+        <div>
+            <label>Country</label>
+            <select id="country">
+                <option value = "IND">India</option>
+                <option value = "PAK">Pakistan</option>
+                <option value = "USA">United States of Amarica</option>
+                <option value = "JPA">Japan</option>
+            </select>
+        </div>
+    </div>
+
+<!--
+    <iframe src="https://www.saucedemo.com/" title="my test" id="saucedemo" style="width:100%;height:1000px;border:0px;"></iframe>
+
+    -->
+    <script>
+    function profilesubmit(){
+        setTimeout( () => {
+            document.getElementById('msgdiv').innerHTML = "<label id=\"msg\">Profile Submitted</label>";
+            const res = confirm("Do you wanna continue");
+            if(res){
+                showAlert("we are taking you to next step");
+            }else{
+                showAlert("Game over");
+            }
+        }, 2000);
+    }
+
+    function showAlert(msg){
+setTimeout( () => {
+
+                alert(msg);
+
+        }, 2000);
+    }
+
+    </script>
+</body>
+</html>

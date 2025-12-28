@@ -1,0 +1,21 @@
+2025-12-21 11:21:52 INFO  [main] Utils - [TestNG] Running:
+  /Users/vaibhavsingh/Library/Caches/JetBrains/IdeaIC2023.3/temp-testng-customsuite.xml
+
+2025-12-21 11:21:56 INFO  [main] LoginModule - Username enter in progress : 
+2025-12-21 11:21:56 INFO  [main] LoginModule - Username enter completed : 
+2025-12-21 11:21:56 INFO  [main] LoginModule - password enter in progress : 
+2025-12-21 11:21:56 INFO  [main] LoginModule - password enter completed
+2025-12-21 11:21:56 INFO  [main] LoginModule - login click completed 
+2025-12-21 11:21:56 INFO  [main] LoginModule - click completed
+2025-12-21 11:21:58 INFO  [main] LoginModule - Username enter in progress : 
+2025-12-21 11:21:58 INFO  [main] LoginModule - Username enter completed : 
+2025-12-21 11:21:58 INFO  [main] LoginModule - password enter in progress : abcd
+2025-12-21 11:21:59 INFO  [main] LoginModule - password enter completed
+2025-12-21 11:21:59 INFO  [main] LoginModule - login click completed 
+2025-12-21 11:21:59 INFO  [main] LoginModule - click completed
+2025-12-21 11:22:01 INFO  [main] LoginModule - Username enter in progress : abcde
+2025-12-21 11:22:01 INFO  [main] LoginModule - Username enter completed : abcde
+2025-12-21 11:22:01 INFO  [main] LoginModule - password enter in progress : 
+2025-12-21 11:22:01 INFO  [main] LoginModule - password enter completed
+2025-12-21 11:22:01 INFO  [main] LoginModule - login click completed 
+2025-12-21 11:22:01 INFO  [main] LoginModule - click completed
